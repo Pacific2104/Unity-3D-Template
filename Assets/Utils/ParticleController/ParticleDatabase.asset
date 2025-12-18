@@ -1,0 +1,205 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fb32d8155dc8de4ca2a78ef2c194cc4, type: 3}
+  m_Name: ParticleDatabase
+  m_EditorClassIdentifier: 
+  particlesSerialized:
+    _serializedList:
+    - Key:
+        mID: 255
+      Value:
+        particleSystem: {fileID: 8118746593060560402, guid: 1a37520d35004604db72f67783fc66a2, type: 3}
+        poolCount: 5
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 256
+      Value:
+        particleSystem: {fileID: 4593184484909914550, guid: fecbf356f507f12419612098ad084d79, type: 3}
+        poolCount: 5
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 1281
+      Value:
+        particleSystem: {fileID: 1114582404318426123, guid: 0975daa0e2fd7fa45a8214419661fbb7, type: 3}
+        poolCount: 5
+        isInfinite: 1
+        duration: -1
+    - Key:
+        mID: 257
+      Value:
+        particleSystem: {fileID: 3434570464246275989, guid: e22a9270d4ee6564ea9e03b8d4c550fc, type: 3}
+        poolCount: 5
+        isInfinite: 1
+        duration: -1
+    - Key:
+        mID: 1537
+      Value:
+        particleSystem: {fileID: 3434570464246275989, guid: e22a9270d4ee6564ea9e03b8d4c550fc, type: 3}
+        poolCount: 5
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 512
+      Value:
+        particleSystem: {fileID: 198230305351688090, guid: fe0e8d553718bd047974c3c4d307f1a8, type: 3}
+        poolCount: 25
+        isInfinite: 1
+        duration: 2
+    - Key:
+        mID: 513
+      Value:
+        particleSystem: {fileID: 198230305351688090, guid: 22555fded65eef946978eab4a6924c74, type: 3}
+        poolCount: 5
+        isInfinite: 1
+        duration: -1
+    - Key:
+        mID: 514
+      Value:
+        particleSystem: {fileID: 2362875668283724652, guid: 2cc22ce91121c3f4793dade1f661bc22, type: 3}
+        poolCount: 5
+        isInfinite: 1
+        duration: -1
+    - Key:
+        mID: 768
+      Value:
+        particleSystem: {fileID: 660604078598729725, guid: a0deec4ddb1966147a11772c5df7cda6, type: 3}
+        poolCount: 2
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 769
+      Value:
+        particleSystem: {fileID: 3875329135514961727, guid: 09e753e00edbb714ebf549c2dd326f01, type: 3}
+        poolCount: 5
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 770
+      Value:
+        particleSystem: {fileID: 4593184484909914550, guid: fecbf356f507f12419612098ad084d79, type: 3}
+        poolCount: 2
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 1024
+      Value:
+        particleSystem: {fileID: 7065867806396367601, guid: 1122a672ca515f04dbbff0b3feeb85cc, type: 3}
+        poolCount: 10
+        isInfinite: 1
+        duration: -1
+    - Key:
+        mID: 1282
+      Value:
+        particleSystem: {fileID: 2871787773508023801, guid: 6336e281dada9f143832fb579bd9e2c6, type: 3}
+        poolCount: 10
+        isInfinite: 1
+        duration: -1
+    - Key:
+        mID: 1280
+      Value:
+        particleSystem: {fileID: 198247871303120836, guid: d1f4d96e18f48a44d9a68376299f1b15, type: 3}
+        poolCount: 2
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 1536
+      Value:
+        particleSystem: {fileID: 2433282508523890284, guid: 3ef3ae421f71c5c4e97fe12dc2fc6312, type: 3}
+        poolCount: 1
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 1792
+      Value:
+        particleSystem: {fileID: 3407343061657758197, guid: 08be0c9d82992004486f868baf9b3c77, type: 3}
+        poolCount: 1
+        isInfinite: 1
+        duration: -1
+    - Key:
+        mID: 1793
+      Value:
+        particleSystem: {fileID: 935419450694057224, guid: e4220fed23b24b349920e51f7d063c6f, type: 3}
+        poolCount: 1
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 258
+      Value:
+        particleSystem: {fileID: 4425129568604114668, guid: e28bdcc0cbd45824eb7964511004a62b, type: 3}
+        poolCount: 5
+        isInfinite: 1
+        duration: -1
+    - Key:
+        mID: 259
+      Value:
+        particleSystem: {fileID: 1524533970525000386, guid: 6fb8f64d7610f864c8336d2ac1b21d9b, type: 3}
+        poolCount: 5
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 260
+      Value:
+        particleSystem: {fileID: 7560431861843546735, guid: 3a862471aa1da1449b369e1b75655244, type: 3}
+        poolCount: 5
+        isInfinite: 1
+        duration: -1
+    - Key:
+        mID: 261
+      Value:
+        particleSystem: {fileID: 1399808586332707029, guid: 5fdbb07f0641d85448992544da21e0e4, type: 3}
+        poolCount: 5
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 1796
+      Value:
+        particleSystem: {fileID: 2391440381742909216, guid: 2aaffd3ea8d4e17489bee9d56781f28d, type: 3}
+        poolCount: 5
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 1797
+      Value:
+        particleSystem: {fileID: 7226888052703040407, guid: 736cb62adfa9ab14380504a8e0c82d30, type: 3}
+        poolCount: 5
+        isInfinite: 1
+        duration: -1
+    - Key:
+        mID: 1795
+      Value:
+        particleSystem: {fileID: 6045060268999129558, guid: ca09b66def344354f89df65887c9aa5d, type: 3}
+        poolCount: 5
+        isInfinite: 1
+        duration: -1
+    - Key:
+        mID: 1283
+      Value:
+        particleSystem: {fileID: 1464252524527086894, guid: 2618a9cf949f78a4599c12822f392429, type: 3}
+        poolCount: 2
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 1284
+      Value:
+        particleSystem: {fileID: 5457332447768635886, guid: d62320904e4b7524e97a39fb32b3cb21, type: 3}
+        poolCount: 5
+        isInfinite: 0
+        duration: -1
+    - Key:
+        mID: 262
+      Value:
+        particleSystem: {fileID: 9157105887693468085, guid: e09f57e88970bd04f9ebfd32fae8369f, type: 3}
+        poolCount: 2
+        isInfinite: 0
+        duration: -1
